@@ -2,16 +2,25 @@
 
 Skill Claude: dari 2 foto (model dan hijab) jadi prompt Google Flow untuk video affiliate hijab.
 
-## Cara pakai
+## Pasang skill (cukup sekali)
 1. Klik `rahmatdanilaffiliate.zip`, lalu klik tombol unduh (Download raw file).
-2. Buka claude.ai, lampirkan file zip, foto model, dan foto hijab.
-3. Ketik `affiliate`, kirim.
-4. Salin 3 prompt ke Google Flow: 1 foto, 2 video (masing-masing 10 detik, 9:16).
-5. Kirim 2 video hasil Flow ke chat yang sama, ketik `edit jadi satu video affiliate`.
+2. Di claude.ai buka Customize > Skills, klik +, lalu Create skill > Upload a skill. Pilih file zip tadi.
+3. Pastikan "Code execution and file creation" aktif.
+
+Belum bisa pasang? Lampirkan saja file zip di chat bersama foto.
+
+## Cara pakai
+1. Buka chat baru, lampirkan foto model dan foto hijab, ketik `affiliate`.
+2. Salin prompt 1 ke Google Flow (unggah foto model lalu foto hijab), rasio 9:16.
+3. Animasikan foto hasilnya dengan prompt 2, lalu sekali lagi dengan prompt 3. Masing-masing 10 detik, 9:16.
+4. Kirim 2 video ke chat yang sama, ketik `edit jadi satu video affiliate`.
+
+## Hasil edit
+Judul, subtitle per kata, zoom bergantian, label fitur, ceklis 3 keunggulan, kartu "Keranjang di Bawah", dan efek suara. Warna mengikuti hijab. Video 720p hasilnya lebih tajam daripada 360p.
 
 ## Catatan
-- Sudah dites di akun Claude gratis: prompt keluar dan 2 video berhasil diedit jadi 1. Batas pemakaian akun gratis tetap berlaku.
-- Pakai foto yang memang boleh kamu gunakan.
-- Pastikan warna dan bentuk hijab di video sama dengan produk asli.
-- Sebut promo hanya kalau produknya memang sedang promo.
-- Nyalakan label AI saat mengunggah video.
+- Isi video dari Flow bisa berbeda tiap kali dibuat, jadi hasil tiap orang mirip gayanya, tidak sama persis.
+- Kalau transkripsi tidak tersedia di akunmu, waktu subtitle hanya perkiraan. Cek sebelum diunggah.
+- Batas pemakaian akun gratis tetap berlaku.
+- Pakai foto yang memang boleh kamu gunakan, dan pastikan warna serta bentuk hijab sama dengan produk asli.
+- Sebut promo hanya kalau memang sedang promo. Nyalakan label AI saat mengunggah.
